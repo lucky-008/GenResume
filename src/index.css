@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media print {
+  body { background: white !important; padding: 0 !important; }
+  .no-print { display: none !important; }
+  #resume-print {
+    box-shadow: none !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    border: none !important;
+  }
+}
+
+/* Allow editing without ugly borders */
+[contentEditable]:focus {
+  outline: 2px dashed #3b82f6;
+  background: rgba(59, 130, 246, 0.05);
+  padding: 0 4px;
+}
